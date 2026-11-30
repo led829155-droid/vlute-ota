@@ -1,28 +1,28 @@
 {
   "appVersion": "0.2.3",
-  "buildNumber": 73,
+  "buildNumber": 74,
   "nativeRuntime": 2,
-  "publishedAt": "2026-11-30T10:27:49.564Z",
-  "notes": "• Chuẩn hóa bộ icon khung giờ Sáng (weather-sunny), Chiều (weather-partly-cloudy) và Tối (weather-night-partly-cloudy) từ MaterialCommunityIcons khớp 100% ảnh gốc.\n• Tự động đồng bộ phông biểu tượng thời tiết mới trực tiếp qua OTA không cần cài lại IPA.\n• Giữ đồng bộ màu sắc môn Lý thuyết / Thực hành và viền đánh dấu ngày hiện tại trên lịch tuần.",
+  "publishedAt": "2026-11-30T10:34:25.766Z",
+  "notes": "• Nâng cấp đầu đọc kiểm tra phiên bản thời gian thực (0 giây độ trễ, không còn bị trễ cache CDN 5 phút).\n• Chuẩn hóa bộ icon khung giờ Sáng (weather-sunny), Chiều (weather-partly-cloudy) và Tối (weather-night-partly-cloudy) từ MaterialCommunityIcons khớp 100% ảnh gốc.\n• Phân tách màu môn Lý thuyết (xanh dương) / Thực hành (cam) và viền xanh đánh dấu ngày hôm nay trên lịch tuần.",
   "changelog": [
+    {
+      "type": "new",
+      "text": "Nâng cấp đầu đọc kiểm tra phiên bản thời gian thực (0 giây độ trễ, không còn bị trễ cache CDN 5 phút)."
+    },
     {
       "type": "improved",
       "text": "Chuẩn hóa bộ icon khung giờ Sáng (weather-sunny), Chiều (weather-partly-cloudy) và Tối (weather-night-partly-cloudy) từ MaterialCommunityIcons khớp 100% ảnh gốc."
     },
     {
-      "type": "new",
-      "text": "Tự động đồng bộ phông biểu tượng thời tiết mới trực tiếp qua OTA không cần cài lại IPA."
-    },
-    {
       "type": "fixed",
-      "text": "Giữ đồng bộ màu sắc môn Lý thuyết / Thực hành và viền đánh dấu ngày hiện tại trên lịch tuần."
+      "text": "Phân tách màu môn Lý thuyết (xanh dương) / Thực hành (cam) và viền xanh đánh dấu ngày hôm nay trên lịch tuần."
     }
   ],
   "bundle": {
-    "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/bundles/73/main.jsbundle",
-    "md5": "b9838310b3734c1457655459b91bb2a2",
-    "sha256": "f54f00130f8aeee1ddb38d759395e0877aed0296ae01bd054aa6f641f7fda30c",
-    "size": 3112150
+    "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/bundles/74/main.jsbundle",
+    "md5": "aa5b470c26fbb19fc13679e8d06ea811",
+    "sha256": "4488cf8f95a09284e1e96c2e880c9d103b1b5dddd71bdb272090e571a6dc6993",
+    "size": 3112832
   },
   "assets": [
     {
