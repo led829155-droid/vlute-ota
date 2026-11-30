@@ -1,0 +1,442 @@
+{
+  "appVersion": "0.2.3",
+  "buildNumber": 67,
+  "nativeRuntime": 1,
+  "publishedAt": "2026-11-30T06:28:40.040Z",
+  "notes": "Build 67: Thanh tác vụ UITabBar Liquid Glass iOS 26 nguyên bản & Cập nhật trực tiếp OTA trong app",
+  "bundle": {
+    "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/bundles/67/main.jsbundle",
+    "md5": "cca6444c055d9b910b7f9eca072d5db8",
+    "sha256": "1f0cb633129d17ccf64d6ff12c76d15b540763816f10fcdd5804170ae1076beb",
+    "size": 1745013
+  },
+  "assets": [
+    {
+      "relPath": "assets/assets/avatar.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/b67f4cc24749eb4d021a6805a8dee327.png",
+      "md5": "b67f4cc24749eb4d021a6805a8dee327",
+      "size": 58452
+    },
+    {
+      "relPath": "assets/assets/campus-map.jpg",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/8945016e68885ecc0fd08547b437358b.jpg",
+      "md5": "8945016e68885ecc0fd08547b437358b",
+      "size": 404410
+    },
+    {
+      "relPath": "assets/assets/logo.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/1b4709dc42c5bb2790b2f309837fd134.png",
+      "md5": "1b4709dc42c5bb2790b2f309837fd134",
+      "size": 88932
+    },
+    {
+      "relPath": "assets/assets/no-notices.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/23166093be250a09454ce3c91c51b11d.png",
+      "md5": "23166093be250a09454ce3c91c51b11d",
+      "size": 2032
+    },
+    {
+      "relPath": "assets/assets/tabs/calendar.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/e4d6db44c08cc3d2edd2bd8f59b1a962.png",
+      "md5": "e4d6db44c08cc3d2edd2bd8f59b1a962",
+      "size": 624
+    },
+    {
+      "relPath": "assets/assets/tabs/calendar@2x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/787bfd56bc12c6070993e5ba1e7a1cf6.png",
+      "md5": "787bfd56bc12c6070993e5ba1e7a1cf6",
+      "size": 1295
+    },
+    {
+      "relPath": "assets/assets/tabs/calendar@3x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/1aad27185a50e003bd97d9a5cef63357.png",
+      "md5": "1aad27185a50e003bd97d9a5cef63357",
+      "size": 1279
+    },
+    {
+      "relPath": "assets/assets/tabs/calendar_outline.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/bde1c7c76903abda727453b0cc9ebd13.png",
+      "md5": "bde1c7c76903abda727453b0cc9ebd13",
+      "size": 645
+    },
+    {
+      "relPath": "assets/assets/tabs/calendar_outline@2x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/c3a99a379aa6e2d0a612cbce3764efaf.png",
+      "md5": "c3a99a379aa6e2d0a612cbce3764efaf",
+      "size": 1404
+    },
+    {
+      "relPath": "assets/assets/tabs/calendar_outline@3x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/b455d30953b9626b870369b4e1c57ef9.png",
+      "md5": "b455d30953b9626b870369b4e1c57ef9",
+      "size": 1358
+    },
+    {
+      "relPath": "assets/assets/tabs/chatbubbles.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/e4660bdad7cf4b0f4b87f07a31022b9c.png",
+      "md5": "e4660bdad7cf4b0f4b87f07a31022b9c",
+      "size": 592
+    },
+    {
+      "relPath": "assets/assets/tabs/chatbubbles@2x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/5247fb249c09939b0016337c8cb9a48e.png",
+      "md5": "5247fb249c09939b0016337c8cb9a48e",
+      "size": 1190
+    },
+    {
+      "relPath": "assets/assets/tabs/chatbubbles@3x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/697f6d931b368fb91938abab0a045d73.png",
+      "md5": "697f6d931b368fb91938abab0a045d73",
+      "size": 1133
+    },
+    {
+      "relPath": "assets/assets/tabs/chatbubbles_outline.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/caa5360cde104a14b171c01391647986.png",
+      "md5": "caa5360cde104a14b171c01391647986",
+      "size": 653
+    },
+    {
+      "relPath": "assets/assets/tabs/chatbubbles_outline@2x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/4d0eb60e78827368bf38b3d9657bb720.png",
+      "md5": "4d0eb60e78827368bf38b3d9657bb720",
+      "size": 1458
+    },
+    {
+      "relPath": "assets/assets/tabs/chatbubbles_outline@3x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/3e4a82e2ad089d3bf4faf0ae678e03f2.png",
+      "md5": "3e4a82e2ad089d3bf4faf0ae678e03f2",
+      "size": 1506
+    },
+    {
+      "relPath": "assets/assets/tabs/flag.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/62871ce752193236a3f53ab8a8d21e9d.png",
+      "md5": "62871ce752193236a3f53ab8a8d21e9d",
+      "size": 439
+    },
+    {
+      "relPath": "assets/assets/tabs/flag@2x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/24769d512fb4b9d0dd6fc84b0b38a995.png",
+      "md5": "24769d512fb4b9d0dd6fc84b0b38a995",
+      "size": 746
+    },
+    {
+      "relPath": "assets/assets/tabs/flag@3x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/32eec3b68b3977677b017d2bed3e2f2b.png",
+      "md5": "32eec3b68b3977677b017d2bed3e2f2b",
+      "size": 662
+    },
+    {
+      "relPath": "assets/assets/tabs/flag_outline.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/b28228d559121a114f4f20ad4e636b18.png",
+      "md5": "b28228d559121a114f4f20ad4e636b18",
+      "size": 519
+    },
+    {
+      "relPath": "assets/assets/tabs/flag_outline@2x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/032da64c71ac6efa74d1d1aeca2e03c3.png",
+      "md5": "032da64c71ac6efa74d1d1aeca2e03c3",
+      "size": 998
+    },
+    {
+      "relPath": "assets/assets/tabs/flag_outline@3x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/c2de3fe6afa364001c12f7a2ecefddc0.png",
+      "md5": "c2de3fe6afa364001c12f7a2ecefddc0",
+      "size": 980
+    },
+    {
+      "relPath": "assets/assets/tabs/home.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/6c4fc3e39a994ea2b0edf7bc6fd65c31.png",
+      "md5": "6c4fc3e39a994ea2b0edf7bc6fd65c31",
+      "size": 607
+    },
+    {
+      "relPath": "assets/assets/tabs/home@2x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/dd8c29b8a9bb709700946f608e37550b.png",
+      "md5": "dd8c29b8a9bb709700946f608e37550b",
+      "size": 1168
+    },
+    {
+      "relPath": "assets/assets/tabs/home@3x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/0f080dfe2acf931674226d81ce2265f7.png",
+      "md5": "0f080dfe2acf931674226d81ce2265f7",
+      "size": 1247
+    },
+    {
+      "relPath": "assets/assets/tabs/home_outline.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/4f7af17346df8824237860977c8c7450.png",
+      "md5": "4f7af17346df8824237860977c8c7450",
+      "size": 626
+    },
+    {
+      "relPath": "assets/assets/tabs/home_outline@2x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/391fe1ef6ab9c20ca3b54b02c5dd0732.png",
+      "md5": "391fe1ef6ab9c20ca3b54b02c5dd0732",
+      "size": 1190
+    },
+    {
+      "relPath": "assets/assets/tabs/home_outline@3x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/e9c411f663238028b7e90b8fb33e2e66.png",
+      "md5": "e9c411f663238028b7e90b8fb33e2e66",
+      "size": 1058
+    },
+    {
+      "relPath": "assets/assets/tabs/notifications.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/d6245cd00c1dc545d0a145fc6c91be40.png",
+      "md5": "d6245cd00c1dc545d0a145fc6c91be40",
+      "size": 445
+    },
+    {
+      "relPath": "assets/assets/tabs/notifications@2x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/912803f194c839a24131a6cb102bf625.png",
+      "md5": "912803f194c839a24131a6cb102bf625",
+      "size": 856
+    },
+    {
+      "relPath": "assets/assets/tabs/notifications@3x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/c055f98c11c98d94b0132ee066ab5782.png",
+      "md5": "c055f98c11c98d94b0132ee066ab5782",
+      "size": 749
+    },
+    {
+      "relPath": "assets/assets/tabs/notifications_outline.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/d8b5d526d09a2000bcafb7b96f56bd29.png",
+      "md5": "d8b5d526d09a2000bcafb7b96f56bd29",
+      "size": 551
+    },
+    {
+      "relPath": "assets/assets/tabs/notifications_outline@2x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/2ddc62dd004abc07a4361755c73e10ce.png",
+      "md5": "2ddc62dd004abc07a4361755c73e10ce",
+      "size": 1098
+    },
+    {
+      "relPath": "assets/assets/tabs/notifications_outline@3x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/1fd44f938a1103e8b4fe5896947b8a7d.png",
+      "md5": "1fd44f938a1103e8b4fe5896947b8a7d",
+      "size": 1135
+    },
+    {
+      "relPath": "assets/assets/tabs/person.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/8025823c53324569e58a61cad630ca09.png",
+      "md5": "8025823c53324569e58a61cad630ca09",
+      "size": 515
+    },
+    {
+      "relPath": "assets/assets/tabs/person@2x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/ae91498f54afc0daf8cc64a7c5b8c573.png",
+      "md5": "ae91498f54afc0daf8cc64a7c5b8c573",
+      "size": 908
+    },
+    {
+      "relPath": "assets/assets/tabs/person@3x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/b314401d148d1ac35ce142a9a38fa538.png",
+      "md5": "b314401d148d1ac35ce142a9a38fa538",
+      "size": 816
+    },
+    {
+      "relPath": "assets/assets/tabs/person_outline.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/334a8cf4247820b0b197d6b64fb47eff.png",
+      "md5": "334a8cf4247820b0b197d6b64fb47eff",
+      "size": 542
+    },
+    {
+      "relPath": "assets/assets/tabs/person_outline@2x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/e4026338991b948b5875f0939edaefa2.png",
+      "md5": "e4026338991b948b5875f0939edaefa2",
+      "size": 1186
+    },
+    {
+      "relPath": "assets/assets/tabs/person_outline@3x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/28fcb6c26f091094d2906b7009e40c02.png",
+      "md5": "28fcb6c26f091094d2906b7009e40c02",
+      "size": 1242
+    },
+    {
+      "relPath": "assets/assets/tabs/qr_code.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/f27ec66bc4b66e049e63c35b36322faa.png",
+      "md5": "f27ec66bc4b66e049e63c35b36322faa",
+      "size": 686
+    },
+    {
+      "relPath": "assets/assets/tabs/qr_code@2x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/501875fedf64eda363974a98639ecc3c.png",
+      "md5": "501875fedf64eda363974a98639ecc3c",
+      "size": 1431
+    },
+    {
+      "relPath": "assets/assets/tabs/qr_code@3x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/dd54ef98640f7f5c533f36194b604a46.png",
+      "md5": "dd54ef98640f7f5c533f36194b604a46",
+      "size": 1109
+    },
+    {
+      "relPath": "assets/assets/tabs/qr_code_outline.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/a81df14e7592d1fa12ba0588f01c8e1c.png",
+      "md5": "a81df14e7592d1fa12ba0588f01c8e1c",
+      "size": 739
+    },
+    {
+      "relPath": "assets/assets/tabs/qr_code_outline@2x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/303fb1408c7d7ab55d1f742c086581a6.png",
+      "md5": "303fb1408c7d7ab55d1f742c086581a6",
+      "size": 1519
+    },
+    {
+      "relPath": "assets/assets/tabs/qr_code_outline@3x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/03e91316ea616535c5c5368ae8c9c853.png",
+      "md5": "03e91316ea616535c5c5368ae8c9c853",
+      "size": 1099
+    },
+    {
+      "relPath": "assets/assets/tabs/ribbon.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/b3673999ded6f070148687fda4070085.png",
+      "md5": "b3673999ded6f070148687fda4070085",
+      "size": 650
+    },
+    {
+      "relPath": "assets/assets/tabs/ribbon@2x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/a668d7c8f7cd56cb4222200e4ba7ac7d.png",
+      "md5": "a668d7c8f7cd56cb4222200e4ba7ac7d",
+      "size": 1497
+    },
+    {
+      "relPath": "assets/assets/tabs/ribbon@3x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/75c18bb09bc7ffebf5e42cb78ab19e70.png",
+      "md5": "75c18bb09bc7ffebf5e42cb78ab19e70",
+      "size": 1484
+    },
+    {
+      "relPath": "assets/assets/tabs/ribbon_outline.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/f4fea209a57ed3e1927c9ac603b148f6.png",
+      "md5": "f4fea209a57ed3e1927c9ac603b148f6",
+      "size": 674
+    },
+    {
+      "relPath": "assets/assets/tabs/ribbon_outline@2x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/e55ae32bb9659a99a8b52b5e265582da.png",
+      "md5": "e55ae32bb9659a99a8b52b5e265582da",
+      "size": 1645
+    },
+    {
+      "relPath": "assets/assets/tabs/ribbon_outline@3x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/9888babd9e1a46affad8aeb861686d32.png",
+      "md5": "9888babd9e1a46affad8aeb861686d32",
+      "size": 1818
+    },
+    {
+      "relPath": "assets/assets/tabs/school.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/490a8b314d1f1bebfec62a9f6137198b.png",
+      "md5": "490a8b314d1f1bebfec62a9f6137198b",
+      "size": 561
+    },
+    {
+      "relPath": "assets/assets/tabs/school@2x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/1ce51cf69ded49f4426b2b1c91d556fa.png",
+      "md5": "1ce51cf69ded49f4426b2b1c91d556fa",
+      "size": 1127
+    },
+    {
+      "relPath": "assets/assets/tabs/school@3x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/00feda29fc98525b54dd217c11e5b121.png",
+      "md5": "00feda29fc98525b54dd217c11e5b121",
+      "size": 1131
+    },
+    {
+      "relPath": "assets/assets/tabs/school_outline.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/bb3533d6b5af7088000d043b36f38ae1.png",
+      "md5": "bb3533d6b5af7088000d043b36f38ae1",
+      "size": 597
+    },
+    {
+      "relPath": "assets/assets/tabs/school_outline@2x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/6de85f95cd18129da4e48fb82d021bf7.png",
+      "md5": "6de85f95cd18129da4e48fb82d021bf7",
+      "size": 1273
+    },
+    {
+      "relPath": "assets/assets/tabs/school_outline@3x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/5d7e60c14cfb3392e46518ce7bd47e0b.png",
+      "md5": "5d7e60c14cfb3392e46518ce7bd47e0b",
+      "size": 1307
+    },
+    {
+      "relPath": "assets/assets/tabs/settings.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/604a1683d354a0510ae491fb21610b4f.png",
+      "md5": "604a1683d354a0510ae491fb21610b4f",
+      "size": 638
+    },
+    {
+      "relPath": "assets/assets/tabs/settings@2x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/c23a7b7ce8012c0db378a4d83fd762a8.png",
+      "md5": "c23a7b7ce8012c0db378a4d83fd762a8",
+      "size": 1356
+    },
+    {
+      "relPath": "assets/assets/tabs/settings@3x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/733007650e297e4754e78489d9f42d1b.png",
+      "md5": "733007650e297e4754e78489d9f42d1b",
+      "size": 1265
+    },
+    {
+      "relPath": "assets/assets/tabs/settings_outline.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/b3f7f0cd665cfe4c48a40f1dc0c9c5c7.png",
+      "md5": "b3f7f0cd665cfe4c48a40f1dc0c9c5c7",
+      "size": 673
+    },
+    {
+      "relPath": "assets/assets/tabs/settings_outline@2x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/9ad1b8b3f00567dcaf88a4491eb5f2c6.png",
+      "md5": "9ad1b8b3f00567dcaf88a4491eb5f2c6",
+      "size": 1690
+    },
+    {
+      "relPath": "assets/assets/tabs/settings_outline@3x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/f8615ae3a2283977f2d8c663fa9e68a0.png",
+      "md5": "f8615ae3a2283977f2d8c663fa9e68a0",
+      "size": 1745
+    },
+    {
+      "relPath": "assets/assets/tabs/time.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/a6528ed84217a3b1998a7784f1d85f46.png",
+      "md5": "a6528ed84217a3b1998a7784f1d85f46",
+      "size": 556
+    },
+    {
+      "relPath": "assets/assets/tabs/time@2x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/c3f99ba7c20c28c3b7c7fb6692defbf6.png",
+      "md5": "c3f99ba7c20c28c3b7c7fb6692defbf6",
+      "size": 1034
+    },
+    {
+      "relPath": "assets/assets/tabs/time@3x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/ed840c8e445e267bb9f2b332658bade3.png",
+      "md5": "ed840c8e445e267bb9f2b332658bade3",
+      "size": 875
+    },
+    {
+      "relPath": "assets/assets/tabs/time_outline.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/fb2f0db289e64c8a014019cf8563db0d.png",
+      "md5": "fb2f0db289e64c8a014019cf8563db0d",
+      "size": 593
+    },
+    {
+      "relPath": "assets/assets/tabs/time_outline@2x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/9436c6f679e2b90291c987be5b846b1d.png",
+      "md5": "9436c6f679e2b90291c987be5b846b1d",
+      "size": 1308
+    },
+    {
+      "relPath": "assets/assets/tabs/time_outline@3x.png",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/549cb6f9439416e93f8fe573f07c9410.png",
+      "md5": "549cb6f9439416e93f8fe573f07c9410",
+      "size": 1322
+    },
+    {
+      "relPath": "assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.ttf",
+      "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/blobs/b4eb097d35f44ed943676fd56f6bdc51.ttf",
+      "md5": "b4eb097d35f44ed943676fd56f6bdc51",
+      "size": 389724
+    }
+  ],
+  "ipaUrl": "https://github.com/led829155-droid/vlute-ota/releases/download/build-67/VLUTE-unsigned.ipa"
+}
