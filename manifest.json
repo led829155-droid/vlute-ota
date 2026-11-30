@@ -1,32 +1,28 @@
 {
   "appVersion": "0.2.3",
-  "buildNumber": 71,
+  "buildNumber": 72,
   "nativeRuntime": 2,
-  "publishedAt": "2026-11-30T08:36:01.142Z",
-  "notes": "• Ra mắt Hộp thoại Trung tâm Cập nhật mới với banner phiên bản và thanh tiến trình tải trực tiếp ngay trong app.\n• Hiển thị chi tiết nhật ký thay đổi phân nhóm rõ ràng: Tính năng mới, Cải tiến và Sửa lỗi.\n• Thiết kế lại bảng Chi tiết học phần (tiêu đề cam, nút đóng gọn, 3 khối Học phần / Nơi học / Giảng viên, trạng thái Chưa cập nhật) và trang Thông báo TKB.\n• Khắc phục triệt để lỗi tự quay về bản cũ sau khi mở lại app nhờ gói Hermes Bytecode v98 (.hbc) và bộ nhớ đệm phiên bundleURL.",
+  "publishedAt": "2026-11-30T10:17:47.230Z",
+  "notes": "• Bổ sung huy hiệu & icon riêng cho lịch học Buổi chiều (mây mặt trời hồng phấn) và Buổi tối (trăng đêm).\n• Phân biệt rõ màu tên môn Lý thuyết (xanh dương) và Thực hành (cam), kèm viền xanh ngày hôm nay và nút Hôm nay nổi bật khi xem ngày khác.\n• Đồng bộ hoàn chỉnh giao diện chi tiết môn học, Thông báo TKB và gói cập nhật trực tiếp Hermes Bytecode v98.",
   "changelog": [
     {
       "type": "new",
-      "text": "Ra mắt Hộp thoại Trung tâm Cập nhật mới với banner phiên bản và thanh tiến trình tải trực tiếp ngay trong app."
-    },
-    {
-      "type": "new",
-      "text": "Hiển thị chi tiết nhật ký thay đổi phân nhóm rõ ràng: Tính năng mới, Cải tiến và Sửa lỗi."
+      "text": "Bổ sung huy hiệu & icon riêng cho lịch học Buổi chiều (mây mặt trời hồng phấn) và Buổi tối (trăng đêm)."
     },
     {
       "type": "improved",
-      "text": "Thiết kế lại bảng Chi tiết học phần (tiêu đề cam, nút đóng gọn, 3 khối Học phần / Nơi học / Giảng viên, trạng thái Chưa cập nhật) và trang Thông báo TKB."
+      "text": "Phân biệt rõ màu tên môn Lý thuyết (xanh dương) và Thực hành (cam), kèm viền xanh ngày hôm nay và nút Hôm nay nổi bật khi xem ngày khác."
     },
     {
       "type": "fixed",
-      "text": "Khắc phục triệt để lỗi tự quay về bản cũ sau khi mở lại app nhờ gói Hermes Bytecode v98 (.hbc) và bộ nhớ đệm phiên bundleURL."
+      "text": "Đồng bộ hoàn chỉnh giao diện chi tiết môn học, Thông báo TKB và gói cập nhật trực tiếp Hermes Bytecode v98."
     }
   ],
   "bundle": {
-    "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/bundles/71/main.jsbundle",
-    "md5": "5483823e49ab6bdeb84219e644698bf3",
-    "sha256": "47cd44108f3590305a5ccc91a7f661922437957871a4752afb77fb87f360004b",
-    "size": 2941059
+    "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/bundles/72/main.jsbundle",
+    "md5": "19c5d53aa316b4aa962ff9f40a491d84",
+    "sha256": "f29413066aed6226235b0be244af8efd3276843fb37cbe2b31e859415222f2c8",
+    "size": 2941309
   },
   "assets": [
     {
