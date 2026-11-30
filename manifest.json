@@ -1,28 +1,32 @@
 {
   "appVersion": "0.2.3",
-  "buildNumber": 70,
+  "buildNumber": 71,
   "nativeRuntime": 2,
-  "publishedAt": "2026-11-30T08:34:44.705Z",
-  "notes": "• Hộp thoại Trung tâm Cập nhật trực quan mới kèm phân nhóm Tính năng mới / Cải tiến / Sửa lỗi.\n• Thiết kế lại bảng Chi tiết học phần (tiêu đề cam, nút đóng gọn, 3 khối Học phần / Nơi học / Giảng viên) và trang Thông báo TKB.\n• Khắc phục triệt để lỗi tự quay về bản cũ sau khi cập nhật OTA nhờ biên dịch chuẩn Hermes Bytecode v98 (.hbc) và khóa phiên bộ nhớ đệm bundleURL.",
+  "publishedAt": "2026-11-30T08:36:01.142Z",
+  "notes": "• Ra mắt Hộp thoại Trung tâm Cập nhật mới với banner phiên bản và thanh tiến trình tải trực tiếp ngay trong app.\n• Hiển thị chi tiết nhật ký thay đổi phân nhóm rõ ràng: Tính năng mới, Cải tiến và Sửa lỗi.\n• Thiết kế lại bảng Chi tiết học phần (tiêu đề cam, nút đóng gọn, 3 khối Học phần / Nơi học / Giảng viên, trạng thái Chưa cập nhật) và trang Thông báo TKB.\n• Khắc phục triệt để lỗi tự quay về bản cũ sau khi mở lại app nhờ gói Hermes Bytecode v98 (.hbc) và bộ nhớ đệm phiên bundleURL.",
   "changelog": [
     {
       "type": "new",
-      "text": "Hộp thoại Trung tâm Cập nhật trực quan mới kèm phân nhóm Tính năng mới / Cải tiến / Sửa lỗi."
+      "text": "Ra mắt Hộp thoại Trung tâm Cập nhật mới với banner phiên bản và thanh tiến trình tải trực tiếp ngay trong app."
+    },
+    {
+      "type": "new",
+      "text": "Hiển thị chi tiết nhật ký thay đổi phân nhóm rõ ràng: Tính năng mới, Cải tiến và Sửa lỗi."
     },
     {
       "type": "improved",
-      "text": "Thiết kế lại bảng Chi tiết học phần (tiêu đề cam, nút đóng gọn, 3 khối Học phần / Nơi học / Giảng viên) và trang Thông báo TKB."
+      "text": "Thiết kế lại bảng Chi tiết học phần (tiêu đề cam, nút đóng gọn, 3 khối Học phần / Nơi học / Giảng viên, trạng thái Chưa cập nhật) và trang Thông báo TKB."
     },
     {
       "type": "fixed",
-      "text": "Khắc phục triệt để lỗi tự quay về bản cũ sau khi cập nhật OTA nhờ biên dịch chuẩn Hermes Bytecode v98 (.hbc) và khóa phiên bộ nhớ đệm bundleURL."
+      "text": "Khắc phục triệt để lỗi tự quay về bản cũ sau khi mở lại app nhờ gói Hermes Bytecode v98 (.hbc) và bộ nhớ đệm phiên bundleURL."
     }
   ],
   "bundle": {
-    "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/bundles/70/main.jsbundle",
-    "md5": "cd710f39fb05764ce16ebd27e03ffdef",
-    "sha256": "9792bfdad71b3995f0c3b2f179bc5ae324811b0d0b08684f313b9e8030303e32",
-    "size": 2962726
+    "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/bundles/71/main.jsbundle",
+    "md5": "5483823e49ab6bdeb84219e644698bf3",
+    "sha256": "47cd44108f3590305a5ccc91a7f661922437957871a4752afb77fb87f360004b",
+    "size": 2941059
   },
   "assets": [
     {
