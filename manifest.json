@@ -1,28 +1,28 @@
 {
   "appVersion": "0.2.3",
-  "buildNumber": 75,
+  "buildNumber": 76,
   "nativeRuntime": 2,
-  "publishedAt": "2026-12-01T01:56:41.274Z",
-  "notes": "• Khóa chống điểm danh trùng mã QR: mỗi mã QR buổi học sau khi điểm danh thành công sẽ được lưu dấu vân tay SHA-256 và chặn quét/gửi lại nhiều lần.\n• Hiển thị cảnh báo rõ môn học và thời điểm đã ghi nhận khi quét lại mã QR cũ (cả từ Camera trực tiếp, Ảnh thư viện và cổng Rèn luyện), kèm nút Hủy mã nhanh.\n• Loại bỏ các bản ghi trùng lặp trong Lịch sử điểm danh khi cùng một mã QR được đối chiếu.",
+  "publishedAt": "2026-12-04T08:53:13.692Z",
+  "notes": "• Sửa lỗi tự điểm danh Rèn luyện bị chặn khi trường mở lượt sớm hơn giờ bắt đầu hoạt động\n• Tự động đánh thức phiên SSO ngầm và chạy trực tiếp qua cầu nối Rèn luyện ngay khi mở màn hình\n• Hỗ trợ truy vấn dự phòng đa học kỳ và tự làm mới trạng thái điểm danh mỗi 5 giây",
   "changelog": [
     {
-      "type": "new",
-      "text": "Khóa chống điểm danh trùng mã QR: mỗi mã QR buổi học sau khi điểm danh thành công sẽ được lưu dấu vân tay SHA-256 và chặn quét/gửi lại nhiều lần."
-    },
-    {
-      "type": "improved",
-      "text": "Hiển thị cảnh báo rõ môn học và thời điểm đã ghi nhận khi quét lại mã QR cũ (cả từ Camera trực tiếp, Ảnh thư viện và cổng Rèn luyện), kèm nút Hủy mã nhanh."
+      "type": "fixed",
+      "text": "Sửa lỗi tự điểm danh Rèn luyện bị chặn khi trường mở lượt sớm hơn giờ bắt đầu hoạt động"
     },
     {
       "type": "fixed",
-      "text": "Loại bỏ các bản ghi trùng lặp trong Lịch sử điểm danh khi cùng một mã QR được đối chiếu."
+      "text": "Tự động đánh thức phiên SSO ngầm và chạy trực tiếp qua cầu nối Rèn luyện ngay khi mở màn hình"
+    },
+    {
+      "type": "improved",
+      "text": "Hỗ trợ truy vấn dự phòng đa học kỳ và tự làm mới trạng thái điểm danh mỗi 5 giây"
     }
   ],
   "bundle": {
-    "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/bundles/75/main.jsbundle",
-    "md5": "892eeb93b7dce19ac7908737a1482aae",
-    "sha256": "4cd65329f6a06061763c4e22a7723cbf9d9e48e48e5144f611767787249127a5",
-    "size": 3119588
+    "url": "https://raw.githubusercontent.com/led829155-droid/vlute-ota/main/bundles/76/main.jsbundle",
+    "md5": "8711d50c0e35daff4b1e764758318c35",
+    "sha256": "0f108bc08c8f21c9606394fadd8c8f29f735a152e2f4ae4781f67effa09be2f0",
+    "size": 3126979
   },
   "assets": [
     {
